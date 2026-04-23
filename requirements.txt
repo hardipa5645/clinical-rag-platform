@@ -1,0 +1,18 @@
+# Core API & Web
+fastapi>=0.115.0
+uvicorn>=0.30.0
+python-dotenv
+
+# AI & RAG
+langchain>=0.3.0
+langchain-huggingface
+langchain-community
+sentence-transformers
+faiss-cpu
+rank_bm25
+pypdf
+
+# Database & Text-to-SQL
+sqlalchemy>=2.0.0
+sqlglot>=25.0.0
+vanna>=2.0.0  # Best for "Golden Query" RAG approach
